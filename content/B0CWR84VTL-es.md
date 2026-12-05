@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Lápiz moderno con efecto brillante a la moda
-- Mina resistente a la rotura gracias a un encolado especial
 - El blanco de todas las miradas gracias al acabado perlado y el tapón brillante
 - Diseño triangular ergonómico
+- Lápiz moderno con efecto brillante a la moda
+- Mina resistente a la rotura gracias a un encolado especial
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CWR84VTL{{</world>}}

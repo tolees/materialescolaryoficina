@@ -31,8 +31,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - El número de dígitos es 10, el formato es pequeño
 - No permite impresión
 - La marca es Milan
-- No es científica
 - El tipo de alimentación es Pilas
+- No es científica
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B01BVFIPY0{{</world>}}

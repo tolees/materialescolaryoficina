@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La gama de colores mas amplia del mercado
 - Dos anchos de línea 2 + 5 mm
-- Tecnología Anti-Secado: Hasta 4 horas destapado sin secarse
 - Tinta a base de agua, recargable
 - Calidad Alemana
+- La gama de colores mas amplia del mercado
+- Tecnología Anti-Secado: Hasta 4 horas destapado sin secarse
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000TK9GVK{{</world>}}

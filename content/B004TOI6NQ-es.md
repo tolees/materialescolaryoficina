@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 16 cm
-- Paqueteage Dimensiones: 2.0 L x 31.0 H x 22.0 W (centimeters)
 - Recomendada para manualidades y Scrapbooking.
+- Paqueteage Dimensiones: 2.0 L x 31.0 H x 22.0 W (centimeters)
+- 16 cm
 - Material duradero
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color del texto: multi
 - Paquete de 8 unidades
-- Fluorescentes
-- Tipo de tinta: tinta a base de agua
 - Tipo de punta: Cincel
+- Fluorescentes
+- Color del texto: multi
+- Tipo de tinta: tinta a base de agua
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B000WKXJ88{{</world>}}

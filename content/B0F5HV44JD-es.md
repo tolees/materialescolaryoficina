@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- El estuche incluye un pincel sintético nº3
-- La siguiente información se aplica a cada unidad del paquete
-- La forma de la nueva pastilla de acuarela evita la dispersión del agua
 - Pastillas de acuarela Giotto de colores luminosos, intensos y cubrientes
 - Muy funcional: la tapa del estuche puede usarse cómo paleta para mezclar colores
+- El estuche incluye un pincel sintético nº3
+- La forma de la nueva pastilla de acuarela evita la dispersión del agua
+- La siguiente información se aplica a cada unidad del paquete
 - Colores ricos en pigmentos, que se mantienen mejor una vez secos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

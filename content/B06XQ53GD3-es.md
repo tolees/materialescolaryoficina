@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Diseño moderno
-- Marca: staedtler
 - Tipo: base de agua
+- Marca: staedtler
 - Color: negro
 
 [🛒 Aquí!!!]({{< param buyurl >}})

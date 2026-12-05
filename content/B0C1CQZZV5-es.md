@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'American Tourister Urban Track - Maleta de cabina Ryanair 25 x 20 x 40 cm 24.5 L 0.50 kg Equipaje de mano Mochila de avión S Underseater Grün Dark Khaki'
-date: 2026-11-16 11:34:16
+date: 2026-12-05 09:51:58
 image: 'https://m.media-amazon.com/images/I/415qLg3ISPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C1CQZZV5/?tag=tolees-21'
 descuento: '55.00'
-average: '35.859375'
+average: '36.0'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

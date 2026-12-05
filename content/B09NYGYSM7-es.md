@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- CREMALLERA
 - Correa acolchada
+- CREMALLERA
 - Correa ajustable
 
 [🛒 Visítala!!!]({{< param buyurl >}})

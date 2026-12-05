@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ariel Pods PODEROSO Detergente lavadora capsulas Frescor Alpino Pack 2x14 | POD GRANDE=2 PODS 2X eliminación de manchas y olores'
-date: 2026-12-03 20:21:42
+date: 2026-12-05 13:10:56
 image: 'https://m.media-amazon.com/images/I/41gDiAeevJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H1WHXF4K/?tag=tolees-21'
 descuento: '31.23'
-average: '10.49'
+average: '10.561428571428571'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolígrafo con un atractivo diseño mate
-- Recambio XB para una escritura extrasuave
 - Color de la tinta: azul
+- Recambio XB para una escritura extrasuave
 - Indeleble
+- Bolígrafo con un atractivo diseño mate
 - Partes del producto fabricadas con un 63% de plástico reciclado
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

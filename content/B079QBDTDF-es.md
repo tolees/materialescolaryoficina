@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Wacom Intuos S Tableta de dibujo incl. Wacom Pen 4K sin batería | Tableta gráfica requiere PC experiencia de lápiz natural de Wacom y un control preciso para dibujar pintar y editar fotos'
-date: 2026-12-03 10:05:36
+date: 2026-12-04 13:05:40
 image: 'https://m.media-amazon.com/images/I/312QplXhxpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B079QBDTDF/?tag=tolees-21'
 descuento: '34.43'
-average: '51.624800000000015'
+average: '50.76296296296298'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

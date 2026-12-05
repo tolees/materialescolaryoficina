@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - La mina está protegida contra roturas gracias a un encolado especial
 - Con forma hexagonal
-- Lápices de colores en estuche de 12 unidades
-- Incluye un pincel
 - La mina es totalmente acuarelable
+- Incluye un pincel
+- Lápices de colores en estuche de 12 unidades
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00ENBRI7A{{</world>}}

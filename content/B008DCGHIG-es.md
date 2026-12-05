@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Colores surtidos
 - Lápices Alpino
-- Caja de cartón con 12 unidades
 - Acuarelables
+- Colores surtidos
+- Caja de cartón con 12 unidades
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B008DCGHIG{{</world>}}

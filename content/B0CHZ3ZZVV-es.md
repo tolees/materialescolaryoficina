@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oxford B-Smart Estuche Escolar 3 Compartimentos Goma Elástica | Color Aqua'
-date: 2026-10-25 09:15:13
+date: 2026-12-04 17:51:14
 image: 'https://m.media-amazon.com/images/I/31xJlyXKpcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

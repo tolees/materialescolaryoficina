@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Con cuadrícula C5
-- Tapa dura, de cartón brillo
 - Tamaño DIN A4. 80 hojas
+- Tapa dura, de cartón brillo
 - Color azul
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

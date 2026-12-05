@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Dos bolsillos laterales elásticos.
 - Bolsillo frontal con cremallera y mosquetón para llaves.
 - Soportes para enganchar una luz.
 - Compartimentos en interior y exterior con cierres de cremallera.
-- Dos bolsillos laterales elásticos.
 - Compartimentos para portátil y tablet acolchados.
 
 [🛒 Visítala!!!]({{< param buyurl >}})

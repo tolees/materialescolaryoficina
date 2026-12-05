@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dispone de un punto cónico que permite hacer caligrafía
+- Tiene un punto fino que permite dibujar y escribir
 - Contiene una tinta de estampación claro
 - NOTA: Las etiquetas en el bolígrafo estarán en negro
-- Tiene un punto fino que permite dibujar y escribir
+- Dispone de un punto cónico que permite hacer caligrafía
 - Adecuado para escribir a mano, garabatos o dibujos que luego se puede realzar con polvos y la pistola de calor
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Una nueva interpretación de nuestro diseño Jotter icónico y elegante, que ha sido un clásico durante 60 años
-- Clic característico de apertura y cierre
 - Equipado con un recambio Quinkflow para disfrutar de un flujo de tinta óptimo y escribir con suavidad; tinta azul, punta mediana; también compatible con recambios de tinta de gel Parker
+- Una nueva interpretación de nuestro diseño Jotter icónico y elegante, que ha sido un clásico durante 60 años
 - Cuerpo de acero inoxidable en acabado violeta realzado con adornos brillantes y un clip con forma de punta de flecha
+- Clic característico de apertura y cierre
 - Estuchado en un distintivo estuche de regalo de Parker
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Bolsillo frontal con cremallera
-- Capacidad: 23,25 l
 - Dimensiones: 15 cm x 31 cm x 44 cm
 - 100% poliéster (reciclado)
+- Capacidad: 23,25 l
+- Bolsillo frontal con cremallera
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FVMLWBGF{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Sin disolventes
-- Extra fuerte
 - Lista al uso, no diluir
+- Extra fuerte
 - Blanco, transparente al secar
 
 [🛒 Aquí!!!]({{< param buyurl >}})

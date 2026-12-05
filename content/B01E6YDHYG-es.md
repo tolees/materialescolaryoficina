@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Patas metálicas
-- Cabeza ergonómica
 - Caja de almacenamiento de protección
+- Cabeza ergonómica
+- Patas metálicas
 - Colores aleatorios
 - Exclusivo sistema de parada - bloquea las piernas para una mayor precisión
 

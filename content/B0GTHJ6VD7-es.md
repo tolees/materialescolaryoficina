@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mr. Wonderful - Agenda escolar 2026-2027 Semanal con Pegatinas – Planificador Semanal Completo Septiembre 2026 a Agosto 2027 con Extras y Organización – Te pareces a mi crush'
-date: 2026-11-23 07:24:19
+date: 2026-12-05 08:25:29
 image: 'https://m.media-amazon.com/images/I/41ztYXzRUKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTHJ6VD7/?tag=tolees-21'
 descuento: '50.03'
-average: '12.965000000000002'
+average: '11.966666666666669'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

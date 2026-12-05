@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- No inflamable
 - Lograr el cumplimiento
-- ALTA RESISTENCIA
-- Ligero y cómodo
 - Resistente al agua
+- Ligero y cómodo
+- ALTA RESISTENCIA
+- No inflamable
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DDL9FRCT{{</world>}}

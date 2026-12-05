@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- No transfiere ni se corre.
-- Su punta delgada y cónica permite mucha flexibilidad para trabajar la curva de la línea de las pestañas.
-- Este perfilador de ojos líquido en formato rotulador proporciona un negro intenso que dura hasta 24 horas
 - Perfecto para líneas finas o gruesas
+- Este perfilador de ojos líquido en formato rotulador proporciona un negro intenso que dura hasta 24 horas
+- Su punta delgada y cónica permite mucha flexibilidad para trabajar la curva de la línea de las pestañas.
+- No transfiere ni se corre.
 - Waterproof y a prueba de manchas.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

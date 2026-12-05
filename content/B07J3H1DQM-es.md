@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Perfecto para notas laborales, universitarias o creatividad con lápices y colores
-- El cuaderno Cahier rosa cinético es un diario con tapa robusta de cartón flexible, personalizable y costura en el lomo
 - Papel marfil sin ácido, calibrado para creatividad y adaptable a todo útil
 - 16 páginas desprendibles, bolsillo, historia Moleskine
+- Perfecto para notas laborales, universitarias o creatividad con lápices y colores
+- El cuaderno Cahier rosa cinético es un diario con tapa robusta de cartón flexible, personalizable y costura en el lomo
 - Bloc con tapa de cartón de color, esquinas redondeadas y hojas rayadas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

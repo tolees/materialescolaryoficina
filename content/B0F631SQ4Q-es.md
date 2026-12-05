@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Organizador integrado con clip para llaves, bolsillo oculto y bolsillo de malla con cremallera
-- Tejido resistente al agua
 - EK30Y, 30 años
+- Tejido resistente al agua
 - Tela repelente al agua
 - Correas de hombro acolchadas ajustables
 

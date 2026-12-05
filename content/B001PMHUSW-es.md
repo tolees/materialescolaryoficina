@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Retractable and refillable with any energel refill
 - Textured grirovides comfort while you write
 - 0.7mm metal ticreates medium lines of black ink
-- Pentel energel alloy gel pen with a silver barrel
 - The combined qualities of liquid and gel ink give smooth writing
+- Pentel energel alloy gel pen with a silver barrel
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B001PMHUSW{{</world>}}

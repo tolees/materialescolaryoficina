@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Regalo Creativo y Elegante: Perfecto para artistas jóvenes, decoraciones DIY y manualidades escolares.
 - Diseño Jumbo con Mina triangular de 5 mm: Cuerpo grueso que facilita el agarre para niños y adultos.
-- Acabado Metálico Sofisticado: Incluye dorado, plateado, cobre, azul acero, verde esmeralda y púrpura brillante.
 - Resaltan sobre Papeles Oscuros: Ideal para tarjetas, invitaciones, lettering y arte en cartulina negra.
+- Acabado Metálico Sofisticado: Incluye dorado, plateado, cobre, azul acero, verde esmeralda y púrpura brillante.
+- Regalo Creativo y Elegante: Perfecto para artistas jóvenes, decoraciones DIY y manualidades escolares.
 - Textura Suave y Coloreado Fluido: Excelente cobertura y brillo en cada trazo.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- 2 bolsillos exteriores con cremallera para objetos de valor
-- Transporte cómodo gracias a hombreras anatómicamente moldeadas y acolchadas
 - Bolsillo interior con cremallera de malla
 - Soporte tipo daisy chain
+- 2 bolsillos exteriores con cremallera para objetos de valor
+- Transporte cómodo gracias a hombreras anatómicamente moldeadas y acolchadas
 - Etiqueta con nombre y dirección
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
