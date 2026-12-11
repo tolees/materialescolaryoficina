@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Carpeta de 60 fundas A4+ Polipropileno ECO Color Azul
-- Fundas ligeramente granuladas y antireflejo. Tamaño: 24x32cm
+- 60 fundas (120 vistas)
 - Color: Azul
 - Polipropileno ECO Opaco y flexible - Grosor 3/10e
-- 60 fundas (120 vistas)
+- Carpeta de 60 fundas A4+ Polipropileno ECO Color Azul
+- Fundas ligeramente granuladas y antireflejo. Tamaño: 24x32cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004HG4HUW{{</world>}}

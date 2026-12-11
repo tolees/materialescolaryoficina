@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PILOT - Caja de 5 Rotuladores FriXion Fineliner - Rotuladores Borrables con Tinta Termosensible - 2 Azules 1 Negro 1 Rojo 1 Verde - Punta Media'
-date: 2026-11-01 21:37:40
+date: 2026-12-10 19:32:56
 image: 'https://m.media-amazon.com/images/I/51yVhbLJUGS._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

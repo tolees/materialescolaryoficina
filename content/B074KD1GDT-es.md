@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Tamaño de la cartulina: 32 x 24 cm
-- Bloc de cartulinas de 170 g/m²
-- El paquete incluye 10 unidades
 - Color: blanco
+- El paquete incluye 10 unidades
+- Bloc de cartulinas de 170 g/m²
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B074KD1GDT{{</world>}}

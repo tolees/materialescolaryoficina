@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'KIPLING Curtis XL Mochila Grande Black Lite Negro'
-date: 2026-05-03 20:56:33
+date: 2026-12-11 11:43:29
 image: 'https://m.media-amazon.com/images/I/313nGFJybIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CSNV1CN9-es KIPLING Curtis XL Mochila Grande Black Lite Negro'
 sku: 'B0CSNV1CN9-es'
 tags: [ 'mochila','🇪🇸', ]
-actualPrice: 35.59 EUR
+actualPrice: 37.0 EUR
 currency: EUR
-price: 35.59
-comparePrice: 42.83 EUR
+price: 37.0
+comparePrice: 79.9 EUR
 prodname: 'KIPLING Curtis XL Mochila Grande Black Lite Negro'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CSNV1CN9/?tag=tolees-21'
-descuento: '16.90'
-average: '35.5933333333333'
+descuento: '53.69'
+average: '35.944999999999972'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 2 compartimentos principales con cremallera
-- Mochila grande con compartimento para portátil
-- Repelente al agua
-- Compartimento para portátil de hasta 15 pulgadas
-- Correas de mochila ajustables y acolchadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CSNV1CN9{{</world>}}

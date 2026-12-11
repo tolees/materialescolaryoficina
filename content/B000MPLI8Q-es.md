@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Indeleble
-- Gran comodidad al escribir
 - Mina estándar de gran capacidad
+- Gran comodidad al escribir
 - Superficie antideslizante y suave al tacto
+- Indeleble
 - Forma triangular ergonómica
 
 [🛒 Aquí!!!]({{< param buyurl >}})

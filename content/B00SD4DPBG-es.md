@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tinta de gel; especial para mándalas
 - Colores básicos
+- Tinta de gel; especial para mándalas
 - Punta acero inoxidable
 
 [🛒 Comprar!!!]({{< param buyurl >}})

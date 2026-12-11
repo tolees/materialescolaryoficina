@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- A partir de 18 meses
 - ¡Con accesorios!: cubo decorado, pala, rastrillo, tamiz, molde y regadera.
-- Fabricado en Francia
-- Con perforaciones para no acumular la arena
+- A partir de 18 meses
 - Licencia 100% oficial
+- Con perforaciones para no acumular la arena
+- Fabricado en Francia
 - Mochila de playa de Spidey y sus amigos
 
 [🛒 Visítala!!!]({{< param buyurl >}})

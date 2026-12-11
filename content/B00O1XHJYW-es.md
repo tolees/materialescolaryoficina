@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EASTPAK OUT OF OFFICE Mochila'
-date: 2026-12-08 08:23:50
+date: 2026-12-10 15:46:14
 image: 'https://m.media-amazon.com/images/I/41GlWudcaSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B00O1XHJYW-es EASTPAK OUT OF OFFICE Mochila'
 sku: 'B00O1XHJYW-es'
 tags: [ 'mochila','🇪🇸', ]
-actualPrice: 48.99 EUR
+actualPrice: 37.0 EUR
 currency: EUR
-price: 48.99
+price: 37.0
 comparePrice: 67.0 EUR
 prodname: 'EASTPAK OUT OF OFFICE Mochila'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00O1XHJYW/?tag=tolees-21'
-descuento: '26.88'
-average: '41.171304347826094'
+descuento: '44.78'
+average: '40.837600000000009'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

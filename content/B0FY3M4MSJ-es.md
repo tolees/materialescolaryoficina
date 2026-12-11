@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 'STABILO - rotulador punta fina - point 88'
-date: 2026-09-18 12:03:50
+title: 'STABILO - rotulador punta fina - point 88 | Click Set de 10 10 colores'
+date: 2026-12-10 13:37:34
 image: 'https://m.media-amazon.com/images/I/61X-IATECTL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0FY3M4MSJ-es STABILO - rotulador punta fina - point 88'
+slug: 'B0FY3M4MSJ-es STABILO - rotulador punta fina - point 88 | Click Set de...'
 sku: 'B0FY3M4MSJ-es'
 tags: [ 'rotulador','stabilo','🇪🇸', ]
 actualPrice: 7.95 EUR
 currency: EUR
 price: 7.95
 comparePrice: 11.86 EUR
-prodname: 'STABILO - rotulador punta fina - point 88'
+prodname: 'STABILO - rotulador punta fina - point 88 | Click Set de 10 10 colores'
 country: 'es'
 flag: '🇪🇸'
 brand: ''

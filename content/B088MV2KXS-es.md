@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- CONTENIDO DEL PACK: Regla de 30 cm, Escuadra 16 cm, Cartabón 22 cm y Medidor de Ángulos
 - Set de reglas escolares transparentes
+- CONTENIDO DEL PACK: Regla de 30 cm, Escuadra 16 cm, Cartabón 22 cm y Medidor de Ángulos
 - Graduación en centímetros y milímetros
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEITZ 53640095 - Dispensador de cinta adhesiva DUAL color negro/antracita | Hoja afilada que garantiza un corte limpio y uniforme; mecanismo seguro para un reemplazo rápido del rollo'
-date: 2026-12-07 14:14:45
+date: 2026-12-10 12:37:36
 image: 'https://m.media-amazon.com/images/I/41pywsVLdfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

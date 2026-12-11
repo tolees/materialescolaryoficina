@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Un bolígrafo: dos puntas para trazos estrechos y amplios
-- Ideal para dibujar, escribir y colorear
-- Paquete de 24 bolígrafos de doble punta para colorear en varios colores
 - Punta estable y resistente a la presión
+- Paquete de 24 bolígrafos de doble punta para colorear en varios colores
+- Ideal para dibujar, escribir y colorear
 - Ancho de trazo aprox. 3 mm y aprox. 0,5 - 0,8 mm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

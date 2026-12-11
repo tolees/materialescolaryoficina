@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Tecnología antisecado, 4 horas de protección contra la deshidratación
 - Superficie antideslizante con aspecto translúcido
 - Práctico clip y forma de bolígrafo extra delgada, perfecto para viajes
-- Tecnología antisecado, 4 horas de protección contra la deshidratación
 - Disponible en muchos colores brillantes y pastelitos
 - 2 grosores de trazo, 14 mm
 

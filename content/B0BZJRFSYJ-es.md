@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Oxford B-Out Mochila Escolar Unisex 30L 42cm Poliéster Color Negro | Bolsillo Acolchado para Portátil Compartimento Isotérmico'
-date: 2026-12-01 09:39:39
+date: 2026-12-10 20:28:27
 image: 'https://m.media-amazon.com/images/I/31r-VzVIIVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Cable Diámetro 2.5mm
-- Asegúrese Este para por Entrada Su Modelo Número
 - Rico Color Aplicación
+- Asegúrese Este para por Entrada Su Modelo Número
+- Cable Diámetro 2.5mm
 - Clásico Calidad para Colorear Lápiz - Ideal para Escuela
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- 8 teclas memoria y Tecla de símbolo + / -
-- Subdivisión en miles y Tecla de corrección rápida
 - Pantalla LC grande de 10 dígitos
 - Calculación de impuestos y de porcentajes
 - Raíz Cuadrada y Cálculo de unidades de tiempo
+- 8 teclas memoria y Tecla de símbolo + / -
+- Subdivisión en miles y Tecla de corrección rápida
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08VVZQ8W7{{</world>}}

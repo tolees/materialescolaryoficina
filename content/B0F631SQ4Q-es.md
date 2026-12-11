@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tela repelente al agua
-- Tejido resistente al agua
-- EK30Y, 30 años
 - Correas de hombro acolchadas ajustables
 - Organizador integrado con clip para llaves, bolsillo oculto y bolsillo de malla con cremallera
+- EK30Y, 30 años
+- Tejido resistente al agua
+- Tela repelente al agua
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F631SQ4Q{{</world>}}

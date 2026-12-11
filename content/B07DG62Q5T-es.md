@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 0
+- 0
 - Bolígrafo
-- 0
-- 0
 - Diseño y funcionalidad
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

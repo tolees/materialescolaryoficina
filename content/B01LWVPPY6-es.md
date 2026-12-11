@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Tecnología Anti-Secado STABILO: Hasta 4 horas destapado sin secarse
 - Calidad Alemana
-- Tinta base al agua
 - Gama de 15 colores
+- Tinta base al agua
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01LWVPPY6{{</world>}}

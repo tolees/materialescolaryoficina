@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Capacidad: 33 L
-- Tamaño: 45 cm × 30 cm
 - 100 % poliéster (reciclado)
+- Tamaño: 45 cm × 30 cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4DRLTMS{{</world>}}

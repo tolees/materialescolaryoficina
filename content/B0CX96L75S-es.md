@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Partes del producto fabricadas con un 63% de plástico reciclado
-- Indeleble
-- Color de la tinta: azul
 - Recambio XB para una escritura extrasuave
+- Indeleble
+- Partes del producto fabricadas con un 63% de plástico reciclado
+- Color de la tinta: azul
 - Bolígrafo con un atractivo diseño mate
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

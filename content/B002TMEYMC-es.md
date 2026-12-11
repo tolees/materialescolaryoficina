@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Fabricado con madera certificada FSC
 - Mina de 4,2mm
+- Fabricado con madera certificada FSC
 - Cuerpo ergonómico triangular grueso
 - Gama de 12 colores
 - Calidad alemana

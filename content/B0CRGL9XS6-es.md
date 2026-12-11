@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mochila Escolar Vans OLD SKOOL DROP VN000H4ZBLK1 Negro'
-date: 2026-12-05 13:16:20
+date: 2026-12-11 07:00:44
 image: 'https://m.media-amazon.com/images/I/31M3NWSIu6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,14 +12,14 @@ tags: [ 'escolar','mochila','🇪🇸', ]
 actualPrice: 22.5 EUR
 currency: EUR
 price: 22.5
-comparePrice: 32.79 EUR
+comparePrice: 31.95 EUR
 prodname: 'Mochila Escolar Vans OLD SKOOL DROP VN000H4ZBLK1 Negro'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CRGL9XS6/?tag=tolees-21'
-descuento: '31.38'
-average: '25.66375'
+descuento: '29.58'
+average: '23.980000000000004'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Zona Soft Grip patentada
-- Apto para diestros y zurdos
 - Mina resistente a la rotura gracias a un encolado especial
 - Colores brillantes
 - Seis lápices de colores Jumbo Grip en estuche de cartón
+- Apto para diestros y zurdos
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0007OECL2{{</world>}}
