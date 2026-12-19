@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lista al uso, no diluir
-- Sin disolventes
 - Extra fuerte
 - Blanco, transparente al secar
+- Sin disolventes
+- Lista al uso, no diluir
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00CWKGT8S{{</world>}}

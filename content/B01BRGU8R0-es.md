@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Basics Tijeras de acero inoxidable cómodas multifuncionales multiusos recubiertas de PVD paquete de 3 oficina hogar cocina multicolor'
-date: 2026-12-13 03:16:55
+date: 2026-12-18 07:13:22
 image: 'https://m.media-amazon.com/images/I/41ANVra+eNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01BRGU8R0/?tag=tolees-21'
 descuento: '29.99'
-average: '9.214117647058826'
+average: '8.9863157894736858'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

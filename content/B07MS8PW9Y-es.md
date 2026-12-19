@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Base giratoria con 5 ruedas para parquet y patas cromadas.
-- Asiento acolchado y comodos reposabrazos fijos.
-- Silla para oficina, escritorio o despacho.
 - Asiento basculante elevable en altura.
+- Asiento acolchado y comodos reposabrazos fijos.
+- Base giratoria con 5 ruedas para parquet y patas cromadas.
+- Silla para oficina, escritorio o despacho.
 - Respaldo transpirable tapizado con tejido 3D.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Moleskine Agenda Diaria 2027 Agenda de 12 Meses con Tapa Blanda y Cierre Elástico Formato L 13x21 Cm Color Verde Mirto'
-date: 2026-12-09 11:53:23
+date: 2026-12-18 20:16:57
 image: 'https://m.media-amazon.com/images/I/31V1AJsDg6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

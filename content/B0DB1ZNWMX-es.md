@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'APLI Kids 19147 - Juegos Reunidos: Oca Parchís 4 en Raya y Escaleras | 2 tableros Reversibles de 26 x 26 cm 64 Piezas de Madera 4 Dados 2-4 Jugadores a Partir de 3 años'
-date: 2026-12-15 08:08:22
+date: 2026-12-18 18:37:40
 image: 'https://m.media-amazon.com/images/I/51kprGno7wL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

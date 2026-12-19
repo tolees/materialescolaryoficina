@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- MATERIAL: Poliuretano y papel 80 g/m².
+- DURACIÓN: Enero 2026 - Diciembre 2026 (12 meses)
 - INTERIOR: 1 Día Página. Amplio espacio de escritura para cada día. Con horas. Artículo en catalán con anualidad multilingüe: catalán, inglés, portugués, gallego, español y euskera. Con información de los festivos de Cataluña.
 - Los artículos Finocam están diseñados para optimizar tu organización personal, haciendo tu vida más práctica, cómoda y a la vez más bella.
-- DURACIÓN: Enero 2026 - Diciembre 2026 (12 meses)
+- MATERIAL: Poliuretano y papel 80 g/m².
 - CONTENIDOS: La anualidad de la agenda incluye la información relativa a la onomástica y a los festivos nacionales. La agenda dispone también de otros contenidos extra: datos personales, calendarios, horario, planificación anual en columnas, planificación mensual cuadriculada, fechas para destacar, hojas para tareas y anotaciones y hojas para teléfonos, direcciones y e-mails.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

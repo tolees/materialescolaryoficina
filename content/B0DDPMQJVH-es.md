@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Metapen Air8 Lápiz para Apple iPad 2018+ Rechazo Palma Alta Precisión | 2X Carga Rápida USB-C Stylus para Apple Pencil con iPad 6/7/8/9/10/11 A16 Mini 5/6/8 Air 3-5/M2/M3/M4 Pro M5/M4/11/12.9/13"'
-date: 2026-12-13 09:35:53
+date: 2026-12-18 13:29:55
 image: 'https://m.media-amazon.com/images/I/11hO-a5pv3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0DDPMQJVH-es Metapen Air8 Lápiz para Apple iPad 2018+ Rechazo Palma...'
 sku: 'B0DDPMQJVH-es'
 tags: [ 'lápiz','🇪🇸', ]
-actualPrice: 16.19 EUR
+actualPrice: 14.98 EUR
 currency: EUR
-price: 16.19
+price: 14.98
 comparePrice: 23.99 EUR
 prodname: 'Metapen Air8 Lápiz para Apple iPad 2018+ Rechazo Palma Alta Precisión | 2X Carga Rápida USB-C Stylus para Apple Pencil con iPad 6/7/8/9/10/11 A16 Mini 5/6/8 Air 3-5/M2/M3/M4 Pro M5/M4/11/12.9/13"'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DDPMQJVH/?tag=tolees-21'
-descuento: '32.51'
-average: '17.839999999999932'
+descuento: '37.56'
+average: '17.678928571428511'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

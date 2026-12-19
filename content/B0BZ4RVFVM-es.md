@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cable resistente a la rotura debido al proceso de unión segura (SV)
+- Ocean Metallic, Violet Metallic and Rose Metallic
 - Lápiz de grafito jumbo con un brillo en los tres nuevos colores metálicos
 - La tapa con purpurina y los puntos brillantes brillan y son un verdadero punto de atracción
-- Ocean Metallic, Violet Metallic and Rose Metallic
 - Forma triangular ergonómica. Producción neutra. Fabricado en Alemania. Grado de dureza: B
 
 [🛒 Comprar!!!]({{< param buyurl >}})

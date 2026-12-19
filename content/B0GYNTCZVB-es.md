@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Finocam Calendario de Pared 2027 | Design · Idioma: Español | Calendario mensual. Planificación y Organización. Ideal para la oficina y para el hogar'
-date: 2026-12-13 08:36:53
+date: 2026-12-18 19:50:49
 image: 'https://m.media-amazon.com/images/I/41mOWpxUS6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

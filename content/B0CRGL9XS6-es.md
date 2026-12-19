@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mochila Escolar Vans OLD SKOOL DROP VN000H4ZBLK1 Negro'
-date: 2026-12-16 11:42:03
+date: 2026-12-18 08:50:56
 image: 'https://m.media-amazon.com/images/I/31M3NWSIu6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CRGL9XS6/?tag=tolees-21'
 descuento: '29.58'
-average: '23.722608695652177'
+average: '23.624800000000004'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Zona de sujeción triangular ergonómica
-- Calidad Alemana
-- Punta de 0,7mm
 - Tinta lavable
+- Calidad Alemana
+- Zona de sujeción triangular ergonómica
+- Punta de 0,7mm
 - Tapón ventilado
 
 [🛒 Visítala!!!]({{< param buyurl >}})

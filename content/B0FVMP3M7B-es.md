@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'adidas Unisex adulto Essentials Back To Campus Bars Backpack Aurora Coffee/Crystal Linen One Size'
-date: 2026-12-16 12:26:18
+date: 2026-12-18 00:30:04
 image: 'https://m.media-amazon.com/images/I/31A52xuwlyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FVMP3M7B/?tag=tolees-21'
 descuento: '47.73'
-average: '17.426666666666666'
+average: '16.990000000000002'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

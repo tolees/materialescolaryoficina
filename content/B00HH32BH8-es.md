@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Calidad Alemana
-- Gama de 46 colores
 - Gran diversidad de estuches
 - Hasta 24 horas destapado sin secarse
+- Gama de 46 colores
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00HH32BH8{{</world>}}

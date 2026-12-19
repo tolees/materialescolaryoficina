@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Compartimento principal para llevar efectos personales.
-- Bolsillo frontal para guardar los pequeños accesorios y bolsillo lateral.
 - Mochila de 24 cm x 32 cm x 13 cm fabricada en poliéster.
+- Bolsillo frontal para guardar los pequeños accesorios y bolsillo lateral.
 - Tirantes ajustables para llevarla cómodamente
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Aptos para casi todas las superficies punta cónica media de 1mm de trazo
 - Más de 1000 metros de escritura
-- Color verde
 - Marcador industrial con cuerpo de aluminio
+- Aptos para casi todas las superficies punta cónica media de 1mm de trazo
+- Color verde
 - Punta de fibra que no se deforma
 
 [🛒 Visítala!!!]({{< param buyurl >}})

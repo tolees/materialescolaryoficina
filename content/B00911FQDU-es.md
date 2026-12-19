@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Lengüeta de índice hecha de cartón reciclado
-- Con un grosor de 220 g/m²
-- Es útil para la oficina
 - Tiene el tamaño A4
+- Es útil para la oficina
+- Con un grosor de 220 g/m²
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00911FQDU{{</world>}}

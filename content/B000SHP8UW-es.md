@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tinta Líquida
-- Con capuchón
 - Roller punta de bola
 - No recargable
+- Tinta Líquida
+- Con capuchón
 - Visor de tinta
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Calidad Alemana
-- Tecnología Anti-Secado STABILO: Hasta 4 horas destapado sin secarse
 - Gama de 15 colores
-- Estuche de 6 unidades
+- Tecnología Anti-Secado STABILO: Hasta 4 horas destapado sin secarse
 - Tinta base al agua
+- Estuche de 6 unidades
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B01LXOQ1KJ{{</world>}}

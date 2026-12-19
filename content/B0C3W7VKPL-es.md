@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ropa deportiva cómoda de llevar
 - Material de calidad
+- Ropa deportiva cómoda de llevar
 - Tiene el logo distintivo de la marca
 
 [🛒 Visítala!!!]({{< param buyurl >}})

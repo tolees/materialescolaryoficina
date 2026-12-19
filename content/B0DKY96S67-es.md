@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Resistencia, versatilidad y efecto iridiscente
 - Con logotipo
+- Resistencia, versatilidad y efecto iridiscente
 - Correas de hombro ajustables combinadas con los bolsillos interiores y exteriores con cremallera
 
 [🛒 Visítala!!!]({{< param buyurl >}})

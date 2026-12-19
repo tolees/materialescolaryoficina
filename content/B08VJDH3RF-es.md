@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Harry Potter Regalos Set de Papelería con Cuaderno de Notas de Hogwarts bolígrafo varita pegatinas y sobres para niños [toy]…'
-date: 2026-12-16 11:41:55
+date: 2026-12-19 01:26:27
 image: 'https://m.media-amazon.com/images/I/619m4iDRGpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08VJDH3RF/?tag=tolees-21'
 descuento: '16.07'
-average: '20.93714285714286'
+average: '21.310000000000002'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

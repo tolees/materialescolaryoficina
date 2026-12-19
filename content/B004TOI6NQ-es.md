@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material duradero
 - Recomendada para manualidades y Scrapbooking.
+- Material duradero
 - Paqueteage Dimensiones: 2.0 L x 31.0 H x 22.0 W (centimeters)
 - 16 cm
 

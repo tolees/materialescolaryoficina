@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Disponible en muchos colores brillantes y pastelitos
-- 2 grosores de trazo, 14 mm
 - Práctico clip y forma de bolígrafo extra delgada, perfecto para viajes
 - Tecnología antisecado, 4 horas de protección contra la deshidratación
+- Disponible en muchos colores brillantes y pastelitos
+- 2 grosores de trazo, 14 mm
 - Superficie antideslizante con aspecto translúcido
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

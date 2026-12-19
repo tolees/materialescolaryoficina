@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'FIXCHORD Cinta Adhesiva Doble Cara Extra Fuerte Cinta Adhesiva de Montaje Fuerte e Impermeable para Tiras de Iluminación LED Decoración de Hogar y Oficina Gris 15.4FT×0.78IN'
-date: 2026-11-28 18:35:52
+date: 2026-12-18 19:09:56
 image: 'https://m.media-amazon.com/images/I/51gWPlNtWUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

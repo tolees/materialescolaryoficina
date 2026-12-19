@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bolsillo frontal con cremallera
-- Capacidad: 27,5 l
-- Bolsillos laterales sin cierre
-- 100% poliéster (reciclado)
-- Correas acolchadas y ajustables para los hombros
 - Dimensiones: 15 cm x 31 cm x 44 cm
+- Capacidad: 27,5 l
+- 100% poliéster (reciclado)
+- Bolsillo frontal con cremallera
+- Correas acolchadas y ajustables para los hombros
+- Bolsillos laterales sin cierre
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F4DKVDJV{{</world>}}
