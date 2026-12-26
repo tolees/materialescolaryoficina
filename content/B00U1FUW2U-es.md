@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Adecuado para lápices de grafito y de.
-- Sacapuntas doble para estándar y de lápices Jumbo
-- Con tornillo de seguridad y goma de borrar integrado
 - Diseño de mariquitas
+- Con tornillo de seguridad y goma de borrar integrado
+- Sacapuntas doble para estándar y de lápices Jumbo
 - Sacapuntas de calidad para fácil y limpia puntas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fundas ligeramente granuladas y antireflejo. Tamaño: 24x32cm
-- Carpeta de 50 fundas A4+ Polipropileno ECO Color Verde oscuro
 - Polipropileno ECO Opaco y flexible - Grosor 3/10e
-- Color: Verde oscuro
 - 50 fundas (100 vistas)
+- Fundas ligeramente granuladas y antireflejo. Tamaño: 24x32cm
+- Color: Verde oscuro
+- Carpeta de 50 fundas A4+ Polipropileno ECO Color Verde oscuro
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B004HG4PTK{{</world>}}

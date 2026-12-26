@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tinta a base de agua, recargable
-- Dos anchos de línea 2 + 5 mm
 - La gama de colores mas amplia del mercado
+- Dos anchos de línea 2 + 5 mm
 - Calidad Alemana
+- Tinta a base de agua, recargable
 - Tecnología Anti-Secado: Hasta 4 horas destapado sin secarse
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Respaldo transpirable tapizado con tejido 3D.
-- Silla para oficina, escritorio o despacho.
 - Asiento basculante elevable en altura.
+- Silla para oficina, escritorio o despacho.
 - Base giratoria con 5 ruedas para parquet y patas cromadas.
 - Asiento acolchado y comodos reposabrazos fijos.
 

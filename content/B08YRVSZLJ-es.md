@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JANSPORT Superbreak One Mochila Unisex adulto Talla única Negro Black'
-date: 2026-12-22 22:51:13
+date: 2026-12-25 16:58:56
 image: 'https://m.media-amazon.com/images/I/31ibFV4HqnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08YRVSZLJ/?tag=tolees-21'
 descuento: '31.61'
-average: '20.785882352941176'
+average: '21.333684210526315'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

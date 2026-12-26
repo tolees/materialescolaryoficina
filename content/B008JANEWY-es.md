@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Una unidad
-- Material de calidad
 - Tamaño: 12 x 66 mm
+- Material de calidad
 - Cinta adhesiva
+- Una unidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B008JANEWY{{</world>}}

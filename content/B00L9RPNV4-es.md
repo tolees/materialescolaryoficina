@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Fabricada con 60% nylon y 40% poliéster
-- Dos compartimentos principales con bolsillo delantero con separadores
-- Altura: 44cm, Ancho: 31cm, Fondo: 25cm
 - Más resistente gracias al asa de goma y al fondo y panel acolchados
+- Dos compartimentos principales con bolsillo delantero con separadores
+- Fabricada con 60% nylon y 40% poliéster
+- Altura: 44cm, Ancho: 31cm, Fondo: 25cm
 - Funda acolchada para portátiles de hasta 15 pulgadas
 
 [🛒 Comprar!!!]({{< param buyurl >}})

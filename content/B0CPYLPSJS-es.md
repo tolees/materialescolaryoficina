@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Deuter Waldfuchs 14 Mochila infantil'
-date: 2026-12-21 06:21:25
+date: 2026-12-24 21:20:33
 image: 'https://m.media-amazon.com/images/I/41IByFr2QDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

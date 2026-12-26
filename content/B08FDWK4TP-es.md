@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'APLI Kids 18531 - Juego Magnético Educativo Cuerpo Humano 63 Imanes | A Partir de 5 años Tablero imantado 28 x 18 cm Esqueleto órganos y músculos 15 fichas en 12 Idiomas'
-date: 2026-12-22 08:12:59
+date: 2026-12-25 20:01:44
 image: 'https://m.media-amazon.com/images/I/41eO-2oGZwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08FDWK4TP/?tag=tolees-21'
 descuento: '24.95'
-average: '14.940487804878012'
+average: '14.885116279069733'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

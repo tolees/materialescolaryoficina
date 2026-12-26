@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tirantes ajustables
-- Producto de calidad óptima
 - Vida al aire libre
+- Producto de calidad óptima
+- Tirantes ajustables
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0C1GVHTN2{{</world>}}

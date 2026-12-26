@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- 100% poliéster (reciclado)
 - Capacidad: 11,5 l
 - Dimensiones: 11 cm x 25 cm x 34 cm
-- 100% poliéster (reciclado)
 - Correas ajustables y acolchadas para los hombros
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

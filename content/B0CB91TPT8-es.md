@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Gran logotipo serigrafiado en la parte delantera o impresión de superficie completa
-- 2 compartimentos principales
-- Daypack
 - Tejido de poliéster reciclado 600D
+- Gran logotipo serigrafiado en la parte delantera o impresión de superficie completa
+- Daypack
+- 2 compartimentos principales
 - Organizador de accesorios en el interior
 
 [🛒 Aquí!!!]({{< param buyurl >}})

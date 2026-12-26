@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Diámetro bola 1,0 mm aprox para un ancho de línea medio
+- Escritura especialmente fácil
 - Cuerpo triangular ergonómico para una escritura relajada
 - Contenido del envío: 10 bolígrafos triangulares de colores surtidos en estuche de cartón
-- Escritura especialmente fácil
-- Diámetro bola 1,0 mm aprox para un ancho de línea medio
 - 10 colores de tinta surtidos: amarillo, naranja, rojo, magenta, violeta, azul, azul claro, verde, verde claro y negro
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

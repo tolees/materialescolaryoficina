@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lenovo Idea Tab 11" 90Hz 6/128GB con lápiz Tab Pen + Folio Teclado Gris | MediaTek Dimensity 6300 Pantalla 11" 2.5K 90Hz 6GB RAM 128GB UFS Wi-Fi 5 Tab Pen + Folio Teclado No Incluye Cargador'
-date: 2026-12-23 17:38:09
+date: 2026-12-25 20:29:08
 image: 'https://m.media-amazon.com/images/I/41shPzjVsSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BIC Highlighter Grip Subrayadores de Punta Biselada Regulable - Colores en Tonos Intensos y Pastel Surtido Pack de 12'
-date: 2026-12-15 11:49:56
+date: 2026-12-25 10:03:54
 image: 'https://m.media-amazon.com/images/I/51KlR97i7iL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B083MRWV1G/?tag=tolees-21'
 descuento: '47.58'
-average: '7.5438297872340527'
+average: '7.4481632653061318'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

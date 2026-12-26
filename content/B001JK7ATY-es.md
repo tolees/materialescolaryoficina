@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Dermatológicamente testada
-- Especialmente recomendada para niños con problemas asmáticos
 - Tiza de la Champagne (Francia)
+- Especialmente recomendada para niños con problemas asmáticos
 - Antipolvo, para minimizar los riesgos de alergia
+- Dermatológicamente testada
 - No ensucia las manos y no raya
 
 [🛒 Visítala!!!]({{< param buyurl >}})

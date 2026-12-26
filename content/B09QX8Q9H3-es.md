@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Loungefly Mochila Tigger Winnie The Pooh Disney 25cm Juventud Unisex Multicolor Multicolor Talla Única'
-date: 2026-12-23 00:20:35
+date: 2026-12-25 06:51:14
 image: 'https://m.media-amazon.com/images/I/41WFGBytuyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09QX8Q9H3/?tag=tolees-21'
 descuento: '40.12'
-average: '58.239999999999995'
+average: '58.511666666666663'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

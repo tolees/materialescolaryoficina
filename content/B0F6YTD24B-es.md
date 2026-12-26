@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- La siguiente información se aplica a cada unidad del paquete
-- Punta precisa para una aplicación sencilla
-- De larga duración; definir; efecto tinte; color intenso
 - Fórmula acuosa y altamente pigmentada
-- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
 - Larga duración
+- De larga duración; definir; efecto tinte; color intenso
+- Punta precisa para una aplicación sencilla
+- Nos oponemos a los experimentos con animales; cosnova aparece internacionalmente con essence y CATRICE tanto en PETA Alemania como en PETA
+- La siguiente información se aplica a cada unidad del paquete
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F6YTD24B{{</world>}}

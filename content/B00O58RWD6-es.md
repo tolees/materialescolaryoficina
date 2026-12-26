@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EASTPAK BENCHMARK Single Estuche para lápices'
-date: 2026-12-23 16:50:59
+date: 2026-12-25 23:21:02
 image: 'https://m.media-amazon.com/images/I/41J7sBnCxWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00O58RWD6/?tag=tolees-21'
 descuento: '28.64'
-average: '7.7985128205128351'
+average: '7.8207614213198111'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

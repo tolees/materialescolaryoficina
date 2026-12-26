@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Superficie pintada, agradable agarre
-- 10 grados de dureza finamente graduados, desde bastante suave (4B) hasta muy duro (4H)
 - Mina irrompible
+- 10 grados de dureza finamente graduados, desde bastante suave (4B) hasta muy duro (4H)
 - Lápiz hexagonal con diseño clásico de rayas
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dimensiones: 440 × 310 mm
-- Capacidad: 27,4 L
-- Correas ajustables para los hombros
 - Refuerzos resistentes al desgaste
+- Capacidad: 27,4 L
+- Dimensiones: 440 × 310 mm
+- Correas ajustables para los hombros
 - Material Principal: 100% Poliéster(100% Reciclado) / Forro: 100% Poliéster(100% Reciclado) / Acolchado: 100% Polietileno
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

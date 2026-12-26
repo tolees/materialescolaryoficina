@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- CLIMACOOL
 - Material Principal: Exterior: 100% Poliéster(100% Reciclado) / Interior: 100% Elastomeros Termoplasticos / Forro: 100% Poliéster(100% Reciclado) / Acolchado: 100% Polietileno
 - Capacidad: 20,0 l
+- CLIMACOOL
 - Tamaño: 45 cm × 26,5 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})

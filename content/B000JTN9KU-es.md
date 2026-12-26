@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- 2 anchos de linea - 2 y 5 mm
-- Disponible en 8 colores
 - Con práctico clip
 - Tecnología Antisecado STABILO: Hasta 4 horas destapado sin secarse
 - Ideal para estuches
+- 2 anchos de linea - 2 y 5 mm
+- Disponible en 8 colores
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B000JTN9KU{{</world>}}

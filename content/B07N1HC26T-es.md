@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Hidrófugo
+- 100% Poliamida
 - 35 altura x 25.5 ancho x 16 profundidad cm
 - Mochila pequeña con funda para tableta
-- 100% Poliamida
-- Hidrófugo
 - 0.5kg peso x 14L volumen
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

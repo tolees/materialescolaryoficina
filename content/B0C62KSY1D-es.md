@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Mensaje “Let’s do it better!” impreso en él
-- Goma de borrar
 - Optimo para la vuelta al col
+- Goma de borrar
 - Sacapuntas con depósito
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

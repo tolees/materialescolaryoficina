@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- 18 MESES: Agenda semanal 2025/2026 que cubre 18 meses, desde julio de 2025 hasta diciembre de 2026 para marcar tus citas y actividades diarias y semanales
-- VARIEDAD: Las agendas semanales de 18 meses están disponibles en una variedad de colores y tamaños, manteniendo el estilo clásico y elegante de Moleskine que las caracteriza
-- PLUS: También incluye un calendario, un planificador de viajes y páginas rayadas para notas
 - LAYOUT: La agenda presenta en la izquierda una página con los días para las citas de la semana y, en la derecha, una página rayada para tomar notas y organizar ideas
+- 18 MESES: Agenda semanal 2025/2026 que cubre 18 meses, desde julio de 2025 hasta diciembre de 2026 para marcar tus citas y actividades diarias y semanales
+- PLUS: También incluye un calendario, un planificador de viajes y páginas rayadas para notas
+- VARIEDAD: Las agendas semanales de 18 meses están disponibles en una variedad de colores y tamaños, manteniendo el estilo clásico y elegante de Moleskine que las caracteriza
 - DISEÑO: La agenda presenta esquinas redondeadas, cierre elástico, cinta marcapáginas, y la inscripción "en caso de pérdida" en la página frontal. El papel de 70 g/m² es de color marfil y libre de ácido
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 6 colores diferentes: negro, rojo, amarillo, azul, verde y violeta.
-- Tinta con base de agua.
 - Grosor variable según la presión que se ejerza.
 - 6 rotuladores de punta blanda.
+- Tinta con base de agua.
 - Ideal para dibujo técnico, diseño, manga o caligrafía.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'deuter Kid Comfort Mochila portabebés'
-date: 2026-12-03 01:19:40
+date: 2026-12-25 16:20:05
 image: 'https://m.media-amazon.com/images/I/411+VpKeptL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08JQYGMSV/?tag=tolees-21'
 descuento: '31.08'
-average: '242.59'
+average: '247.55'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

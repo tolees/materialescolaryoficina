@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Color : gris azulado claro
-- Trazo : 0,4 mm
 - Tipo : de fibra
+- Trazo : 0,4 mm
 - Marca : stabilo
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

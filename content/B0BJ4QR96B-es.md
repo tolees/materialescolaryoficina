@@ -28,22 +28,22 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Under Armour Negro Mochila Essential Lite
-- Model number: 1380476
-- Pocket description: Bolsillo de utilidad
-- Pattern: Sólido
-- Special feature: Impermeable
-- Lining description: Poliéster
-- Water resistance level: waterproof
-- Storage volume: 25.5 liters
-- Theme: Animales
-- Sport type: Ejercicio_&_Fitness
-- Material: Poliéster
-- Item dimensions: 11.8 inches
-- Strap type: Correas de espalda
-- Recommended uses for product: Deporte
-- Item depth width height: 15.0 centimeters
 - Care instructions: Limpieza con un paño húmedo
+- Lining description: Poliéster
+- Pocket description: Bolsillo de utilidad
+- Item depth width height: 15.0 centimeters
+- Strap type: Correas de espalda
+- Pattern: Sólido
+- Water resistance level: waterproof
+- Recommended uses for product: Deporte
+- Theme: Animales
+- Model number: 1380476
+- Material: Poliéster
+- Special feature: Impermeable
+- Item dimensions: 11.8 inches
+- Sport type: Ejercicio_&_Fitness
+- Under Armour Negro Mochila Essential Lite
+- Storage volume: 25.5 liters
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BJ4QR96B{{</world>}}

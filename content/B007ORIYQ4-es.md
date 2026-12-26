@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Un producto de calidad
-- Colores: azul neón, verde neón, amarillo neón, naranja neón, rosa neón, tamaño: 45 x 12 mm
 - Paquete de 5 colores de índices de película
 - Fácil de usar
+- Colores: azul neón, verde neón, amarillo neón, naranja neón, rosa neón, tamaño: 45 x 12 mm
+- Un producto de calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B007ORIYQ4{{</world>}}
